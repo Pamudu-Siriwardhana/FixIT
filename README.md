@@ -25,7 +25,7 @@ FixIt connects customers with verified local technicians (electricians, plumbers
 ## Why FixIt
 Independent technicians mostly find work by word of mouth, keep no records of what they earn, and have no protection against price disputes or unpaid jobs. Customers struggle to find skilled, honest help nearby and don't know what a fair price is.
 
-FixIt makes the whole job transparent, from finding a technician to getting paid:
+FixIt makes the whole job transparent and easier, from finding a technician to getting paid:
 
 - **Trust:** every customer and technician is verified by an admin (NIC and uploaded documents) before they can trade, and technicians build a public rating.
 - **Fair prices:** the admin sets a minimum and maximum price per profession. Customer and technician negotiate inside that range.
